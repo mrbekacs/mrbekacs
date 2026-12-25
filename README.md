@@ -17,7 +17,6 @@
 
 
 
-<!--## 🏆 GitHub Trophies-->
 <!--![](https://github-profile-trophy.vercel.app/?username=mrbekacs&theme=radical&no-frame=true&no-bg=false&margin-w=4)-->
 
 <picture>
