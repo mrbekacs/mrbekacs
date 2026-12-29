@@ -12,7 +12,8 @@
 
 <p align="center">
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=mrbekacs&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrbekacs&theme=tokyonight&show_icons=true&hide_border=true&layout=compact" />
+  <!--
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrbekacs&theme=tokyonight&show_icons=true&hide_border=true&layout=compact" /> -->
 </p>
 
 
